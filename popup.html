@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Just Scroll Alt Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="setting-group">
+      <div class="label-row">
+        <label for="multiplierNumber" data-locale="multiplierLabel">スクロール速度の倍率:</label>
+        <span id="savedIndicator" class="saved-indicator hidden" data-locale="savedMessage">✓ 保存</span>
+      </div>
+      <div class="stepper-controls">
+        <button id="decrementBtn" class="step-btn">−</button>
+        <div class="number-input-wrapper">
+          <input type="number" id="multiplierNumber" min="1" step="1" value="3">
+          <span class="unit" data-locale="multiplierUnit">倍</span>
+        </div>
+        <button id="incrementBtn" class="step-btn">+</button>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "extName": {
+    "message": "Just Scroll Alt",
+    "description": "The name of the extension"
+  },
+  "extDesc": {
+    "message": "Multiplies scroll speed when scrolling with the Alt key pressed. (VSCode-style)",
+    "description": "The description of the extension"
+  },
+  "multiplierLabel": {
+    "message": "Scroll Speed Multiplier:",
+    "description": "Label for the multiplier input"
+  },
+  "multiplierUnit": {
+    "message": "x",
+    "description": "Unit label for multiplier"
+  },
+  "savedMessage": {
+    "message": "✓ Saved",
+    "description": "Short saved indicator text"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "extName": {
+    "message": "Just Scroll Alt",
+    "description": "The name of the extension"
+  },
+  "extDesc": {
+    "message": "Altキーを押しながらのスクロール速度を倍増させます。（VSCode互換）",
+    "description": "The description of the extension"
+  },
+  "multiplierLabel": {
+    "message": "スクロール速度の倍率:",
+    "description": "Label for the multiplier input"
+  },
+  "multiplierUnit": {
+    "message": "倍",
+    "description": "Unit label for multiplier"
+  },
+  "savedMessage": {
+    "message": "✓ 保存",
+    "description": "Short saved indicator text"
+  }
+}

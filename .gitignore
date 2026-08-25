@@ -1,0 +1,49 @@
+# ==========================================
+# Chrome拡張機能開発用 .gitignore
+# ==========================================
+
+# パッケージ成果物・配布用アーカイブ（ストア提出用zipやcrx）
+*.zip
+*.crx
+
+# 秘密鍵・証明書・署名ファイル（セキュリティ保護）
+*.pem
+*.key
+*.pfx
+*.keystore
+
+# 環境変数・秘密情報設定ファイル
+.env
+.env.*
+!.env.example
+secrets.json
+keys.json
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# エディタ・IDE設定ファイル（ローカル個別設定）
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ログファイル
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node.js関連（将来的にビルドツール・バンドラー等を導入した場合）
+node_modules/
+dist/
+build/
+coverage/
+.temp/
+.cache/
